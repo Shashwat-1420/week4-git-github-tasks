@@ -47,7 +47,7 @@ def main():
         elif args.cmd == 'complete':
             for t in tasks:
                 if t['id'] == args.id:
-                    t['done'] = True
+                    t['done'] = False
                     print(f'Completed #{args.id}')
                     break
         elif args.cmd == 'delete':
