@@ -4,6 +4,7 @@ DEMO_USERS = {"alice": "wonderland", "bob": "builder"}
 def login(username: str, password: str) -> bool:
     if not username.strip() or not password.strip():
         # Review suggestion: reject blank inputs before lookup
+        # Review suggestion: reject blank inputs before lookup
         return False
     return DEMO_USERS.get(username.strip()) == password.strip()
 
