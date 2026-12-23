@@ -1,0 +1,8 @@
+#!/bin/sh
+# Task 8.1: commit-msg hook enforcing a minimum commit message length (10 chars).
+msg_file="$1"
+first_line=$(head -n 1 "$msg_file" | sed 's/[[:space:]]*$//')
+if [ "$(printf '%s' "$first_line" | wc -m)" -lt 10 ]; then
+    echo "commit-msg hook: commit message must be at least 10 characters." >&2
+    exit 1
+fi
