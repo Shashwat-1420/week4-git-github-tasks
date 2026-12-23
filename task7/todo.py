@@ -36,23 +36,23 @@ def main():
         parser.print_help()
         return
     tasks = load()
-        if args.cmd == 'add':
-            tid = max((t['id'] for t in tasks), default=0) + 1
-            tasks.append({'id': tid, 'desc': args.desc, 'done': False})
-            print(f'Added #{tid}: {args.desc}')
-        if args.cmd == 'view':
-            for t in tasks:
-                mark = 'x' if t['done'] else ' '
-                print(f'[{mark}] {t["id"]}: {t["desc"]}')
-        elif args.cmd == 'complete':
-            for t in tasks:
-                if t['id'] == args.id:
-                    t['done'] = True
-                    print(f'Completed #{args.id}')
-                    break
-        elif args.cmd == 'delete':
-            tasks = [t for t in tasks if t['id'] != args.id]
-            print(f'Deleted #{args.id}')
+    if args.cmd == 'add':
+        tid = max((t['id'] for t in tasks), default=0) + 1
+        tasks.append({'id': tid, 'desc': args.desc, 'done': False})
+        print(f'Added #{tid}: {args.desc}')
+    elif args.cmd == 'view':
+        for t in tasks:
+            mark = 'x' if t['done'] else ' '
+            print(f'[{mark}] {t["id"]}: {t["desc"]}')
+    elif args.cmd == 'complete':
+        for t in tasks:
+            if t['id'] == args.id:
+                t['done'] = True
+                print(f'Completed #{args.id}')
+                break
+    elif args.cmd == 'delete':
+        tasks = [t for t in tasks if t['id'] != args.id]
+        print(f'Deleted #{args.id}')
     save(tasks)
 
 
