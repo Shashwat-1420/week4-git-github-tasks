@@ -13,3 +13,5 @@ Task 1: Getting Started with Git
 feature-A versions.
 
 Task 1.2: Modified README.txt with a short note on tracking changes.
+
+Task 2.3 (feature-A): README line updated on feature-A.
