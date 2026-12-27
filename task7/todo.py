@@ -24,12 +24,18 @@ def save(tasks):
 def main():
     parser = argparse.ArgumentParser(description='Simple To-Do List')
     sub = parser.add_subparsers(dest='cmd')
+    p = sub.add_parser('add')
+    p.add_argument('desc')
     sub.add_parser('view')
     args = parser.parse_args()
     if args.cmd is None:
         parser.print_help()
         return
     tasks = load()
+        if args.cmd == 'add':
+            tid = max((t['id'] for t in tasks), default=0) + 1
+            tasks.append({'id': tid, 'desc': args.desc, 'done': False})
+            print(f'Added #{tid}: {args.desc}')
         if args.cmd == 'view':
             for t in tasks:
                 mark = 'x' if t['done'] else ' '
