@@ -12,3 +12,5 @@ Task 1: Getting Started with Git
 - Merge feature-A into main (Task 2.2) -- combined with feature-A README notes.
 
 Task 1.2: Modified README.txt with a short note on tracking changes.
+
+Task 2.3 (main): README line updated on main.
