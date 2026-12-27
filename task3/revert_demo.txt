@@ -1,1 +1,0 @@
-Temporary commit to demonstrate git revert (Task 3.2).
