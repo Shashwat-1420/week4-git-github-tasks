@@ -16,3 +16,5 @@ Task 1.2: Modified README.txt with a short note on tracking changes.
 Task 2.3 (main): README line updated on main.
 Task 2.3 (feature-A): README line updated on feature-A.
 Task 2.3 (resolved): combined main and feature-A README updates.
+
+Work in progress stashed for Task 3.5.
