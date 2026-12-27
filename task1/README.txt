@@ -11,3 +11,5 @@ Task 1: Getting Started with Git
 - Add a Python script (hello.py) in a separate commit.
 - Merge feature-A into main (Task 2.2) -- conflict resolved by combining main and
 feature-A versions.
+
+Task 1.2: Modified README.txt with a short note on tracking changes.
